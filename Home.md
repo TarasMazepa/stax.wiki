@@ -1,6 +1,6 @@
 ### Here is overview of some stax commands.
 
-![image](https://github.com/TarasMazepa/stax/assets/6552358/1b797aa4-55ca-4aa6-a8c1-9333399ed30a)
+![image](https://github.com/TarasMazepa/stax/assets/6552358/c3025256-2e4f-4c8f-95c1-095ab9b8b514)
 
 ![image](https://github.com/TarasMazepa/stax/assets/6552358/013c5848-1697-49b2-a1b2-17f17eeea9cb)
 
